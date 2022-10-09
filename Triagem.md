@@ -35,6 +35,11 @@ Exibe informações básicas sobre a edição em tela, tal como o nome do partic
 
 Exibe o histórico do artigo a partir do início do wikiconcurso, com o nome do editor, horário e diferença de bytes entre a edição realizada e a edição anterior.
 
+# Última avaliação
+![image](https://user-images.githubusercontent.com/40328018/194776085-a3e610c0-3dc1-475c-8417-c25162d16f2b.png)
+
+Exibe os parâmetros da última avaliação realizada e o link da edição na Wikipédia. Um botão é exibido para modificar os parâmetros da avaliação, caso necessário.
+
 # Informações gerais
 ![image](https://user-images.githubusercontent.com/40328018/194775926-150b465e-cfea-4134-ac0d-54cad15da2f0.png)
 
