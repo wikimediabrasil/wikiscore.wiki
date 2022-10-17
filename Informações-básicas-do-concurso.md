@@ -1,22 +1,24 @@
 Ao criar um novo concurso, as configurações são inseridas no arquivo de dados (`data.php`). Para cada concurso uma nova array deve ser inserida no final do arquivo, tal como o seguinte exemplo:
 
+```php
 'name_id' => array(
-        'start_time'            => "1615766399",           //Unix time
-        'end_time'              => "1621123200",           //Unix time
-        'name'                  => "Example Contest 2020", //Long name of the contest
-        'revert_time'           => "24",            //Recommended, but can be changed
-        'official_list_pageid'  => "6496164",              //Page ID of the list of articles
-        'category_pageid'       => "6517644",              //Category containing the articles
-        'endpoint'              => "https://domain/w/index.php",
-        'api_endpoint'          => "https://domain/w/api.php",
-        'outreach_name'         => 'Museu/Wikiconcurso',   //Course address at outreachdashboard.wmflabs.org/courses/
-        'bytes_per_points'      => "3000",                 //Number of bytes needed to reach 1 point
-        'max_bytes_per_article' => "90000",                //Maximum number of bytes allowed per article, per participant
-        'pictures_per_points'   => "5",                    //Number of images needed to reach 1 point
-        'pictures_mode'         => "0",                    //See below
-        'max_pic_per_article'   => "3",                    //Maximum number of pictures allowed per article, per participant
-        'theme'                 => "amber"                 //See list: https://www.w3schools.com/w3css/w3css_colors.asp
+    'start_time'            => "1615766399",
+    'end_time'              => "1621123200",
+    'name'                  => "Example Contest 2020",
+    'revert_time'           => "24",
+    'official_list_pageid'  => "6496164",
+    'category_pageid'       => "6517644",
+    'endpoint'              => "https://domain/w/index.php",
+    'api_endpoint'          => "https://domain/w/api.php",
+    'outreach_name'         => 'Museu/Wikiconcurso',
+    'bytes_per_points'      => "3000",
+    'max_bytes_per_article' => "90000",
+    'pictures_per_points'   => "5",
+    'pictures_mode'         => "0",
+    'max_pic_per_article'   => "3",
+    'theme'                 => "amber"
 )
+```
 
 Observando cada parâmetro:
 
@@ -52,4 +54,33 @@ Endereço do ponto de acesso principal da wiki. Consulte mais informações no [
 
 Endereço do ponto de acesso da API da wiki. Consulte mais informações no [manual da MediaWiki](https://www.mediawiki.org/wiki/Manual:Api.php).
 
-## outreach_name (Nome do concurso no Outreach Dashboard
+## outreach_name (Nome do concurso no Outreach Dashboard)
+
+URL do concurso no Outreach Dashboard. Se o link for "https://outreachdashboard.wmflabs.org/courses/Foo/Bar", o valor que deve ser inserido será "Foo/Bar".
+
+## bytes_per_points (Bytes por ponto)
+
+Valor necessário de bytes para que seja conferido 1 ponto ao participante. 
+
+## max_bytes_per_article (Máximo de bytes por artigo-participante)
+
+Valor máximo de bytes que será considerado por cada artigo e por cada participante.
+
+## pictures_per_points (Imagens por ponto)
+
+Número necessário de imagens inseridas nos artigos para que seja conferido 1 ponto ao participante.
+
+## max_pic_per_article (Máximo de imagens por artigo-participante)
+
+Valor máximo de imagens que será considerado por cada artigo e por cada participante.
+
+## pictures_mode (Modo de imagem)
+
+Configuração de contabilização das imagens. Três modos são aceitos nesse campo:
+* 0 = Sistema booleano por artigo. Contabiliza apenas a inserção de uma imagem em um artigo, ignorando outras imagens adicionadas no mesmo artigo. 
+* 1 = Sistema booleano por edição. Contabiliza apenas a inserção de uma imagem em uma edição, ignorando outras imagens adicionadas na mesma edição. 
+* 2 = Sistema integer. Contabiliza cada imagem inserida no artigo até o máximo estabelecido em 'max_bytes_per_article'.
+
+## theme (Tema)
+
+Esquema de cores que será utilizado internamente na ferramenta. Consulte a lista completa [aqui](https://www.w3schools.com/w3css/w3css_colors.asp).
