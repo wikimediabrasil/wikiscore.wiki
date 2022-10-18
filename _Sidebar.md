@@ -6,6 +6,7 @@
 
 - [[Informações básicas do concurso]]
 - [[Banco de dados]]
+- [[Gestor]]
 
 ## Explorando a ferramenta
 
