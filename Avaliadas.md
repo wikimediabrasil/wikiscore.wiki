@@ -1,0 +1,1 @@
+A página de edições avaliadas é responsável pela geração da planilha de edições em formato [CSV](https://pt.wikipedia.org/wiki/Comma-separated_values). Ao clicar no botão, o download da planilha será realizado automaticamente.
