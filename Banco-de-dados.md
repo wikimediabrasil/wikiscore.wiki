@@ -1,4 +1,4 @@
-Ao criar um novo concurso, também é necessário criar suas respectivas tabelas no banco de dados. Os comandos em formato SQL estão (`NewTables.sql`).
+Ao criar um novo concurso, também é necessário criar suas respectivas tabelas no banco de dados. Os comandos em formato SQL estão em `NewTables.sql`.
 
 ## Banco de dados
 Crie um banco de dados para uso desta ferramenta. Caso esse banco de dados seja de uso não-exclusivo, certifique-se que não haverá conflito com a nomenclatura dos nomes das tabelas.

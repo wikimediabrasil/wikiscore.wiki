@@ -20,67 +20,67 @@ Ao criar um novo concurso, as configurações são inseridas no arquivo de dados
 )
 ```
 
-Observando cada parâmetro:
+## Parâmetros
 
-## name_id
+### name_id
 
 Nome abrevidado do concurso. Procure manter esse nome simples e sem caracteres especiais.
 
-## start_time / end_time (Horário de início/término)
+### start_time / end_time (Horário de início/término)
 
 Horários que a ferramenta deve utilizar para considerar as edições feitas pelos participantes. Tais horários devem ser inseridos no formato "unix".
 
-## name (Nome do concurso)
+### name (Nome do concurso)
 
 Nome do concurso. Para fins de clareza, recomenda-se inserir o nome sem prefixos (tal como "Wikiconcurso X").
 
-## revert_time (Tempo de reversão)
+### revert_time (Tempo de reversão)
 
 O prazo, em horas, que a ferramenta deve "segurar" a disponibilização das edições para avaliação. Esse prazo é útil para que a edição realizada seja apreciada pela própria comunidade de editores, onde o conteúdo inserido possa ser revertido ou eliminado. Esse valor deve ser preferencialmente associado com o prazo de atualização do banco de dados, para que as alterações realizadas na wiki sejam refletidas no banco de dados. Recomenda-se um prazo padrão de 24 horas.
 
-## official_list_pageid (ID de página da lista oficial)
+### official_list_pageid (ID de página da lista oficial)
 
 ID da página da wiki onde os artigos participantes devem estar listados. Esses artigos devem estar devidamente linkados para que sejam reconhecidos pela ferramenta. O ID da página pode ser encontrado no menu lateral "Informações da página".
 
-## category_pageid (ID da categoria oficial)
+### category_pageid (ID da categoria oficial)
 
 ID da categoria onde os artigos participantes devem estar categorizados. O ID da categoria pode ser encontrado no menu lateral "Informações da página".
 
-## endpoint (Ponto de acesso)
+### endpoint (Ponto de acesso)
 
 Endereço do ponto de acesso principal da wiki. Consulte mais informações no [manual da MediaWiki](https://www.mediawiki.org/wiki/Manual:Index.php).
 
-## api_endpoint (Ponto de acesso da API)
+### api_endpoint (Ponto de acesso da API)
 
 Endereço do ponto de acesso da API da wiki. Consulte mais informações no [manual da MediaWiki](https://www.mediawiki.org/wiki/Manual:Api.php).
 
-## outreach_name (Nome do concurso no Outreach Dashboard)
+### outreach_name (Nome do concurso no Outreach Dashboard)
 
 URL do concurso no Outreach Dashboard. Se o link for "https://outreachdashboard.wmflabs.org/courses/Foo/Bar", o valor que deve ser inserido será "Foo/Bar".
 
-## bytes_per_points (Bytes por ponto)
+### bytes_per_points (Bytes por ponto)
 
 Valor necessário de bytes para que seja conferido 1 ponto ao participante. 
 
-## max_bytes_per_article (Máximo de bytes por artigo-participante)
+### max_bytes_per_article (Máximo de bytes por artigo-participante)
 
 Valor máximo de bytes que será considerado por cada artigo e por cada participante.
 
-## pictures_per_points (Imagens por ponto)
+### pictures_per_points (Imagens por ponto)
 
 Número necessário de imagens inseridas nos artigos para que seja conferido 1 ponto ao participante.
 
-## max_pic_per_article (Máximo de imagens por artigo-participante)
+### max_pic_per_article (Máximo de imagens por artigo-participante)
 
 Valor máximo de imagens que será considerado por cada artigo e por cada participante.
 
-## pictures_mode (Modo de imagem)
+### pictures_mode (Modo de imagem)
 
 Configuração de contabilização das imagens. Três modos são aceitos nesse campo:
 * 0 = Sistema booleano por artigo. Contabiliza apenas a inserção de uma imagem em um artigo, ignorando outras imagens adicionadas no mesmo artigo. 
 * 1 = Sistema booleano por edição. Contabiliza apenas a inserção de uma imagem em uma edição, ignorando outras imagens adicionadas na mesma edição. 
 * 2 = Sistema integer. Contabiliza cada imagem inserida no artigo até o máximo estabelecido em 'max_bytes_per_article'.
 
-## theme (Tema)
+### theme (Tema)
 
 Esquema de cores que será utilizado internamente na ferramenta. Consulte a lista completa [aqui](https://www.w3schools.com/w3css/w3css_colors.asp).
