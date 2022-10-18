@@ -8,7 +8,7 @@ Neste campo deve ser inserido o número da edição que deseja consultar/modific
 # Reavaliação
 ![image](https://user-images.githubusercontent.com/40328018/194780102-1297e17e-00fd-4c42-8e33-4c6c1666ba7f.png)
 
-Seção idêntica à de [avaliação](https://github.com/WikiMovimentoBrasil/wikiconcursos/wiki/Triagem#avalia%C3%A7%C3%A3o), possui a particularidade de ser exibida somente quando o avaliador que está realizando a consulta for o mesmo que realizou a avaliação inicial.
+Seção idêntica à de [avaliação](https://github.com/WikiMovimentoBrasil/wikiconcursos/wiki/Triagem#avalia%C3%A7%C3%A3o), possui a particularidade de ser exibida somente quando o avaliador que está realizando a consulta for o mesmo que realizou a avaliação inicial ou quando o avaliador atual seja o gestor do concurso.
 
 # Dados da edição
 ![image](https://user-images.githubusercontent.com/40328018/194780263-fa08cd08-562a-4523-814a-6272ad7ad055.png)
