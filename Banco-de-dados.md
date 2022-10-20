@@ -6,7 +6,7 @@ Crie um banco de dados para uso desta ferramenta. Caso esse banco de dados seja 
 ## Tabelas
 Serão criadas 4 tabelas, cada uma com uma função específica na ferramenta. Cada tabela será nomeada no formato `name_id__tabela`:
 
-### credencials
+### credentials
 Essa tabela é responsável por armazenar os dados dos avaliadores de edição. Os dados são preenchidos automaticamente quando o avaliador realiza o pré-cadastro na página de login do concurso. Uma vez pré-cadastrado, o gestor do concurso deverá habilitar o avaliador em "[[Avaliadores]]".
 * user_id: Chave primária da tabela
 * user_name: Nome do avaliador
