@@ -8,6 +8,7 @@ Ao criar um novo concurso, as configurações são inseridas no arquivo de dados
     'revert_time'           => "24",
     'official_list_pageid'  => "6496164",
     'category_pageid'       => "6517644",
+    'category_petscan'      => "231212",
     'endpoint'              => "https://domain/w/index.php",
     'api_endpoint'          => "https://domain/w/api.php",
     'outreach_name'         => 'Museu/Wikiconcurso',
@@ -45,6 +46,10 @@ ID da página da wiki onde os artigos participantes devem estar listados. Esses 
 ### category_pageid (ID da categoria oficial)
 
 ID da categoria onde os artigos participantes devem estar categorizados. O ID da categoria pode ser encontrado no menu lateral "Informações da página".
+
+### category_petscan (PetScan ID)
+
+Caso desejado, é possível designar um [PetScan ID](https://meta.wikimedia.org/wiki/PetScan/en#PetScan_ID_(PSID)) ao invés de uma categoria. Note que se ambos forem fornecidos, apenas o PetScan ID será considerado.
 
 ### endpoint (Ponto de acesso)
 
