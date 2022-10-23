@@ -17,6 +17,7 @@ Ao criar um novo concurso, as configurações são inseridas no arquivo de dados
     'pictures_per_points'   => "5",
     'pictures_mode'         => "0",
     'max_pic_per_article'   => "3",
+    'minimum_bytes'         => "200",
     'theme'                 => "color",
     'color'                 => "6667AB"
 )
@@ -71,6 +72,10 @@ Valor necessário de bytes para que seja conferido 1 ponto ao participante.
 ### max_bytes_per_article (Máximo de bytes por artigo-participante) - Obrigatório
 
 Valor máximo de bytes que será considerado por cada artigo e por cada participante.
+
+### minimum_bytes (Mínimo de bytes por edição) - Opcional
+
+Valor mínimo de bytes necessário para que uma edição seja avaliável. Caso seja informado o valor `-1`, o sistema disponibilizará edições com número de bytes negativos para avaliação.
 
 ### pictures_per_points (Imagens por ponto) - Obrigatório
 
