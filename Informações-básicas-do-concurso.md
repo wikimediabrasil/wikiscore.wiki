@@ -81,7 +81,7 @@ Valor mínimo de bytes necessário para que uma edição seja avaliável. Caso s
 
 Número necessário de imagens inseridas nos artigos para que seja conferido 1 ponto ao participante.
 
-### max_pic_per_article (Máximo de imagens por artigo-participante) - Obrigatório
+### max_pic_per_article (Máximo de imagens por artigo-participante) - Opcional
 
 Valor máximo de imagens que será considerado por cada artigo e por cada participante.
 
