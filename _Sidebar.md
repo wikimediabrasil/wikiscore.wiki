@@ -4,7 +4,7 @@
 
 ## Criando um concurso
 
-- [[Informações básicas do concurso]]
+- [[Criando um novo concurso]]
 - [[Banco de dados]]
 - [[Gestor]]
 
