@@ -76,3 +76,7 @@ Esquema de cores que será utilizado internamente na ferramenta.
 ### Cor personalizada (hex) - Opcional
 
 Caso necessite de mais opções de cores, defina o parâmetro do tema como `Personalizado` e insira nesse parâmetro um valor de cor hexadecimal sem #.
+
+### E-mail do gestor - Obrigatório
+
+E-mail do avaliador responsável por gerir o concurso. A senha de acesso será enviada por e-mail.
