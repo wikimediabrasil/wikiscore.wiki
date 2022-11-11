@@ -4,8 +4,8 @@
 
 ## Criando um concurso
 
+- [[Planejamento prévio]]
 - [[Criando um novo concurso]]
-- [[Banco de dados]]
 - [[Gestor]]
 
 ## Explorando a ferramenta
@@ -20,4 +20,5 @@
 
 ## Detalhes técnicos
 
+- [[Banco de dados]]
 - [[Fórmula de contagem de pontos]]

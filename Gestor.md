@@ -11,4 +11,6 @@ Após concluir as configurações do concurso e a ativação do banco de dados, 
 2. Insira um nome (recomenda-se a parte inicial do e-mail, antes do arroba)
 3. Insira o e-mail
 4. Insira o hash da senha (recomenda-se a geração do hash da senha em https://phppasswordhash.com/)
-2. Insira a letra `G` como status
+5. Insira a letra `G` como status
+
+> Por conflitos de codificação, as senhas geradas externamente poderão não funcionar ao realizar login. Prefira senhas contendo apenas letras ou números, sem acentos e nem códigos especiais. Uma vez cadastrado, o usuário poderá trocar a senha posteriormente.
