@@ -6,7 +6,6 @@
 
 - [[Planejamento prévio]]
 - [[Criando um novo concurso]]
-- [[Gestor]]
 
 ## Explorando a ferramenta
 
